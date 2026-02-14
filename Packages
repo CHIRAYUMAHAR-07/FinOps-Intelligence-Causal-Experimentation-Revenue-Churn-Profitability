@@ -1,0 +1,11 @@
+#!pip install -q prophet xgboost lifetimes mlflow scikit-learn \
+               statsmodels scipy plotly kaleido faker duckdb \
+               pyarrow pandas numpy matplotlib seaborn lifelines
+
+# Try causal inference (optional)
+try:
+    !pip install -q dowhy
+except:
+    pass
+
+print(' All packages installed!')
